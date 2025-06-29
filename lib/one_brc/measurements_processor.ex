@@ -33,6 +33,7 @@ defmodule OneBRC.MeasurementsProcessor do
       "9" -> OneBRC.MeasurementsProcessor.Version9.process(count)
       "10" -> OneBRC.MeasurementsProcessor.Version10.process(count)
       "11" -> OneBRC.MeasurementsProcessor.Version11.process(count)
+      "12" -> OneBRC.MeasurementsProcessor.Version12.process(count)
       _ -> raise "Unknown version"
     end
   end
