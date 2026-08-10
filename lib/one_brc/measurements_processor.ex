@@ -21,7 +21,7 @@ defmodule OneBRC.MeasurementsProcessor do
 
   defp process_with_version(count, version) do
     case String.upcase(version) do
-      "N" -> OneBRC.MeasurementsProcessor.Version8.process(count)
+      "N" -> OneBRC.MeasurementsProcessor.Version14.process(count)
       "1" -> OneBRC.MeasurementsProcessor.Version1.process(count)
       "2" -> OneBRC.MeasurementsProcessor.Version2.process(count)
       "3" -> OneBRC.MeasurementsProcessor.Version3.process(count)
@@ -34,6 +34,8 @@ defmodule OneBRC.MeasurementsProcessor do
       "10" -> OneBRC.MeasurementsProcessor.Version10.process(count)
       "11" -> OneBRC.MeasurementsProcessor.Version11.process(count)
       "12" -> OneBRC.MeasurementsProcessor.Version12.process(count)
+      "13" -> OneBRC.MeasurementsProcessor.Version13.process(count)
+      "14" -> OneBRC.MeasurementsProcessor.Version14.process(count)
       _ -> raise "Unknown version"
     end
   end
